@@ -1,0 +1,129 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #006eff;
+}
+
+h2{
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+h3{
+    font-size: 25px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+h4{
+    font-size: 21px;
+    font-weight: 600;
+    color: #642d2d;
+}
+
+h5{
+    font-size: 18px;
+    font-weight: 500;
+    color: #2e4f7d;
+}
+
+h6{
+    font-size: 16px;
+    font-weight: 500;
+    color: #6a1d1d;
+}
+
+p{
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3ac237;
+    margin-bottom: 16px;
+}
+
+button.btn{
+    background-color: #2563eb !important;
+    color: white !important;
+    border: 2px solid #2563eb !important;
+    padding: 12px 24px !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: 0.3s !important;
+}
+
+button:hover.btn:hover{
+    background-color: #0891b2 !important;
+    border-color: #0891b2 !important;
+    transform: scale(1.05) !important;
+}
+
+button:active.btn:active{
+    background-color: #1e3a8a !important;
+    transform: scale(0.95) !important;
+}
+
+a:hover{
+    color: #000dff !important;
+    text-decoration: underline !important;
+}
+
+a:active{
+    color: #dc2626 !important;
+}
+
+.about-page #about{
+    padding:50px 0;
+}
+.about-page #about .content{
+    padding:20px;
+    margin-bottom:25px;
+    border:1px solid #2563eb;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.resume-page #resume{
+    padding: 50px 0;
+}
+.resume-page .resume-item{
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #2563eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.portfolio-page #portfolio{
+    padding:50px 0;
+}
+.portfolio-page .portfolio-item{
+    padding:15px;
+    margin-bottom:25px;
+    border:1px solid #2563eb;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.navmenu{
+    background-color:#1e293b;
+    padding:15px 25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+#scroll-top{
+    background-color:#2563eb;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
