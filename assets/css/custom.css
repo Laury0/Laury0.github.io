@@ -127,3 +127,43 @@ a:active{
     border-radius:50%;
     box-shadow:0 4px 10px rgba(0,0,0,0.3);
 }
+
+ul{
+    list-style-type:square;
+    color:#22c55e;
+}
+ul li::marker{
+    color:#497be8;
+    font-size:20px;
+}
+
+ul ul{
+    list-style-type:circle;
+    padding-left:30px;
+    color:#497be8;
+}
+
+ol{
+    list-style-type:upper-roman;
+    color:#22c55e;
+}
+ol li::before{
+    content:"➤ ";
+    color:#497be8;
+    font-weight:bold;
+}
+
+table th{
+    background-color:#2563eb;
+    color:white;
+    font-weight:bold;
+    text-align:center;
+}
+table tr:nth-child(even){
+    background-color:#e2e8f029;
+}
+table th,table td{
+    padding:12px;
+    text-align:center;
+    vertical-align:middle;
+}
