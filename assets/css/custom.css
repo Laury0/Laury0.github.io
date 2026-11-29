@@ -369,3 +369,37 @@ table th,table td{
         transform:scale(1.5);
     }
 }
+
+.contact .php-email-form input:not([type="range"]),
+.contact .php-email-form textarea{
+    border-radius:8px;
+    padding:12px 15px;
+    font-size:15px;
+}
+
+.contact .php-email-form label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.contact .php-email-form .form-range{
+    cursor:pointer;
+}
+
+.contact .php-email-form .row{
+    row-gap:20px;
+}
+
+#form-result{
+    background-color:#eeeade;
+    color:#222;
+    padding:10px;
+    margin-top:20px;
+    border-radius:5px;
+}
+
+#form-result p{
+    margin:0;
+    font-style:italic;
+}
