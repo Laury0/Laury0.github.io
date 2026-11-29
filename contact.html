@@ -26,6 +26,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Personal
@@ -145,53 +146,50 @@
     <div class="row gy-4">
 
         <div class="col-md-6">
-            <input type="text" name="name" class="form-control"
-                   placeholder="Vardas" required>
+          <input type="text" name="name" class="form-control"
+            placeholder="Vardas" required>
         </div>
 
         <div class="col-md-6">
-            <input type="text" name="surname" class="form-control"
-                   placeholder="Pavardė" required>
+          <input type="text" name="surname" class="form-control"
+            placeholder="Pavardė" required>
         </div>
 
         <div class="col-md-6">
-            <input type="email" name="email" class="form-control"
-                   placeholder="El. paštas" required>
+          <input type="email" name="email" class="form-control"
+            placeholder="El. paštas" required>
         </div>
 
         <div class="col-md-6">
-            <input type="tel" name="phone" class="form-control"
-                   placeholder="Telefono numeris" required>
+          <input type="tel" name="phone" id="phone" class="form-control" placeholder="+370 6xx xxxxx" 
+            maxlength="14" inputmode="numeric" required>
         </div>
 
         <div class="col-md-12">
-            <input type="text" name="address" class="form-control"
-                   placeholder="Adresas" required>
+          <input type="text" name="address" class="form-control" placeholder="Adresas" required>
         </div>
 
         <div class="col-md-12">
-            <label>Kaip vertinate svetainės dizainą?</label>
-            <input type="range" name="rating1" min="1" max="10" value="5"
-                   class="form-range">
-            <output id="rating1-value">5</output>/10
+          <label>Kaip vertinate svetainės dizainą?</label>
+          <input type="range" name="rating1" min="1" max="10" value="5" class="form-range">
+          <output id="rating1-value">5</output>/10
         </div>
 
         <div class="col-md-12">
-            <label>Kaip vertinate svetainės funkcionalumą?</label>
-            <input type="range" name="rating2" min="1" max="10" value="5"
-                   class="form-range">
-            <output id="rating2-value">5</output>/10
+          <label>Kaip vertinate svetainės funkcionalumą?</label>
+          <input type="range" name="rating2" min="1" max="10" value="5" class="form-range">
+          <output id="rating2-value">5</output>/10
         </div>
 
         <div class="col-md-12">
-            <label>Kaip vertinate svetainės informacijos pateikimą?</label>
-            <input type="range" name="rating3" min="1" max="10" value="5"
-                   class="form-range">
-            <output id="rating3-value">5</output>/10
+          <label>Kaip vertinate svetainės informacijos pateikimą?</label>
+          <input type="range" name="rating3" min="1" max="10" value="5" class="form-range">
+          <output id="rating3-value">5</output>/10
         </div>
 
         <div class="col-md-12 text-center">
-            <button type="submit" id="submit-btn" disabled>Siųsti</button>
+          <button type="submit" id="submit-btn" disabled>Siųsti</button>
+          <button type="button" id="clear-btn">Išvalyti</button>
         </div>
 
     </div>

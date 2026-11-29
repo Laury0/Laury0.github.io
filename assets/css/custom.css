@@ -317,7 +317,7 @@ table th,table td{
 }
 
 .services-page #services{
-    background:linear-gradient(270deg,#2563eb,#7c3aed,#0891b2);
+    background:linear-gradient(270deg,#0f172a,#123b35,#172554);
     background-size:600% 600%;
     animation:gradientAnimation 10s ease infinite;
 }
@@ -392,14 +392,37 @@ table th,table td{
 }
 
 #form-result{
-    background-color:#eeeade;
-    color:#222;
-    padding:10px;
+    background-color:#1725543e;
+    padding:15px;
     margin-top:20px;
-    border-radius:5px;
+    border-radius:8px;
 }
 
 #form-result p{
-    margin:0;
-    font-style:italic;
+    color:#ffffff;
+    margin:0 0 8px 0;
+}
+
+.invalid-field{
+    border:2px solid red;
+}
+
+.validation-error{
+    display:block;
+    color:red;
+    font-size:13px;
+    margin-top:5px;
+}
+
+#clear-btn{
+    background:#64748b;
+    color:white;
+    border:2px solid #64748b;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#clear-btn:hover{
+    background:#475569;
 }

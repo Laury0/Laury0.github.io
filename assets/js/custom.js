@@ -46,6 +46,97 @@ document.querySelector(".php-email-form").addEventListener("submit",function(eve
 let forma=document.querySelector(".php-email-form");
 let mygtukas=document.getElementById("submit-btn");
 
-forma.addEventListener("input",function(){
-    mygtukas.disabled=!forma.checkValidity();
+function tikrintiLauka(laukas){
+
+    let klaida="";
+    let reiksme=laukas.value.trim();
+
+    if(laukas.required && reiksme===""){
+        klaida="Šis laukas privalomas";
+    }
+
+    else if(laukas.name==="name" || laukas.name==="surname"){
+        if(!/^[\p{L}\s'-]+$/u.test(reiksme)){
+            klaida="Galima naudoti tik raides";
+        }
+    }
+
+    else if(laukas.type==="email" && !laukas.validity.valid){
+        klaida="Įveskite tinkamą el. pašto adresą";
+    }
+
+    else if(laukas.type==="range" && (reiksme<1 || reiksme>10)){
+        klaida="Vertinimas turi būti nuo 1 iki 10";
+    }
+    let pranesimas=laukas.parentElement.querySelector(".validation-error");
+    if(!pranesimas){
+        pranesimas=document.createElement("small");
+        pranesimas.className="validation-error";
+        laukas.parentElement.appendChild(pranesimas);
+    }
+    pranesimas.textContent=klaida;
+    laukas.classList.toggle("invalid-field",klaida!=="");
+    return klaida==="";
+}
+
+function tikrintiForma(){
+    let teisinga=true;
+
+    forma.querySelectorAll("input").forEach(function(laukas){
+        if(laukas.name==="phone")return;
+        if(!tikrintiLauka(laukas)){
+            teisinga=false;
+        }
+    });
+    mygtukas.disabled=!teisinga;
+}
+
+forma.querySelectorAll("input").forEach(function(laukas){
+    if(laukas.name==="phone")return;
+    laukas.addEventListener("input",tikrintiForma);
+    laukas.addEventListener("blur",tikrintiForma);
+
+});
+
+tikrintiForma();
+
+let telefonas=document.getElementById("phone");
+
+telefonas.addEventListener("input",function(){
+    let skaiciai=telefonas.value.replace(/\D/g,"");
+
+    if(skaiciai.startsWith("370")){
+        skaiciai=skaiciai.slice(3);
+    }
+    else if(skaiciai.startsWith("8")){
+        skaiciai=skaiciai.slice(1);
+    }
+    skaiciai=skaiciai.slice(0,8);
+
+    let formatas="+370";
+
+    if(skaiciai.length>0){
+        formatas+=" "+skaiciai.slice(0,3);
+    }
+    if(skaiciai.length>3){
+        formatas+=" "+skaiciai.slice(3);
+    }
+    telefonas.value=formatas;
+});
+
+let valyti=document.getElementById("clear-btn");
+
+valyti.addEventListener("click",function(){
+    forma.reset();
+    document.getElementById("form-result").innerHTML="";
+    forma.querySelectorAll(".validation-error").forEach(function(klaida){
+        klaida.remove();
+    });
+    forma.querySelectorAll(".invalid-field").forEach(function(laukas){
+        laukas.classList.remove("invalid-field");
+    });
+    forma.querySelectorAll('input[type="range"]').forEach(function(slider){
+        document.getElementById(slider.name+"-value").textContent=slider.value;
+    });
+    mygtukas.disabled=true;
 });
